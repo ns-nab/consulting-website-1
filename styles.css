@@ -1,0 +1,12 @@
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#F3F0EB}
+a{color:#1E2B3F;text-decoration:none}
+a:hover{text-decoration:underline}
+a.cta:hover{text-decoration:none;filter:brightness(0.92)}
+a:focus-visible{outline:3px solid #1E2B3F;outline-offset:3px}
+@media (max-width:640px){
+  header,section,footer{padding-left:24px!important;padding-right:24px!important}
+  h1{font-size:44px!important}
+  blockquote{font-size:24px!important}
+}
