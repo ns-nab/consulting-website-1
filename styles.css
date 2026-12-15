@@ -1,10 +1,10 @@
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#F3F0EB}
-a{color:#1E2B3F;text-decoration:none}
+html{color-scheme:dark;scroll-behavior:smooth}
+body{margin:0;background:#0F1724;color:#ECE8E1}
+a{color:#ECE8E1;text-decoration:none}
 a:hover{text-decoration:underline}
 a.cta:hover{text-decoration:none;filter:brightness(0.92)}
-a:focus-visible{outline:3px solid #1E2B3F;outline-offset:3px}
+a:focus-visible{outline:3px solid #C98A4B;outline-offset:3px}
 @media (max-width:640px){
   header,section,footer{padding-left:24px!important;padding-right:24px!important}
   h1{font-size:44px!important}
